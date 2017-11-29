@@ -11,7 +11,7 @@ Bottom: holds power supply, ESP8266 and the switch on a PCB
 
 Top: can easily be removed, plugs into the Cherry MX Switch
 
-## Elektronics
+## Electronics
 
 - ESP8266 (ESP-WROOM-02) with NodeMCU firmware
 - Power supply:
