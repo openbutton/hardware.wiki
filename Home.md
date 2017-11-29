@@ -1,3 +1,6 @@
+# What is it?
+A smart hardware "Do something" button that is connected to your WiFi and powered by an ESP8266 chip programmed with Lua. The target price for one button is $15.
+
 # Hardware
 
 ## Case
