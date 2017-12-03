@@ -16,7 +16,7 @@ Top: can easily be removed, plugs into the Cherry MX Switch
 
 ## Electronics
 
-- ESP8266 ([ESP-12F](https://www.ebay.de/itm/322911281206)) with NodeMCU firmware [~2 €]
+- ESP8266 ([ESP-12F](https://www.ebay.de/itm/322911281206)) with NodeMCU firmware [~2,50 €]
 - Power supply:
   - Button cell CR2477 (because it has 1000 mAh) with [holder](https://www.ebay.de/itm/351818674668) [~3 € + 0,50 €]
   - [Boost Converter](https://de.aliexpress.com/item/Low-Quiescent-Current-1-5V-1-8V-3V-to-3-3V-Boost-DC-DC-Converter-Board/32802383877.html) [1,50 €]
