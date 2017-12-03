@@ -26,7 +26,7 @@ Top: can easily be removed, plugs into the Cherry MX Switch
   - short blink: success
   - triple blink: network error
   - blinking quickly five times: program error
-- Resistor and capacitor for multi-functional reset button: https://arduino.stackexchange.com/a/35418
+- Resistor and capacitor for multi-functional reset button: https://arduino.stackexchange.com/a/35418 (?!)
 
 Cost: ~8€ + Case
 
