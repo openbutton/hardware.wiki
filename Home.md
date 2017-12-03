@@ -16,23 +16,25 @@ Top: can easily be removed, plugs into the Cherry MX Switch
 
 ## Electronics
 
-- ESP8266 (ESP-WROOM-02) with NodeMCU firmware
+- ESP8266 ([ESP-12F](https://www.ebay.de/itm/322911281206)) with NodeMCU firmware [~2 €]
 - Power supply:
-  - Button cell CR2477 with holder
-  - HLK-PM03 for AC power
-- Main component: Cherry MX Brown Switch
+  - Button cell CR2477 (because it has 1000 mAh) with holder (https://www.ebay.de/itm/351818674668) [~3 € + 0,50 €]
+  - [Boost Converter](https://de.aliexpress.com/item/Low-Quiescent-Current-1-5V-1-8V-3V-to-3-3V-Boost-DC-DC-Converter-Board/32802383877.html) [1,50 €]
+- Main component: Cherry MX Switch of your choice (http://www.switchtop.com/product/cherry-mx-switches) [0,60 €]
 - Small print button for setup mode
 - LED for status codes
   - short blink: success
   - triple blink: network error
   - blinking quickly five times: program error
 
+Cost: ~8€ + Case
+
 # Software
 
 - Deep Sleep with RF_CAL, main button on reset pin
 - Setup mode is activated when the small button is pressed within 3 seconds after the main button.
   - Setup mode: ESP acts as an AP with the SSID `openbutton <chip-id>` . In that WiFi, the setup interface can be reached at `[setup.openbutton.org](http://setup.openbutton.org)` or `10.10.10.10` .
-  - On first installation a password is generated, which should be printed or written on the swich. This password is later used as a PSK for the network.
+  - On first installation a password is generated, which should be printed or written on the button. This password is later used as a PSK for the network.
   - Options in setup mode:
     - Editing the do.lua file
     - Loading existing programs from the examples repo or an URL
