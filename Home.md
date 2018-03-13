@@ -22,13 +22,13 @@ Top: can easily be removed, plugs into the Cherry MX Switch
   - 2x AAA battery (because it can supply the required current) with [holder](http://de.farnell.com/keystone/2466/batteriehalter/dp/1702632) [~4 €]
   - [Boost Converter](https://de.aliexpress.com/item/Low-Quiescent-Current-1-5V-1-8V-3V-to-3-3V-Boost-DC-DC-Converter-Board/32802383877.html) [1,50 €]
 - Main component: [Cherry MX Switch](http://www.switchtop.com/product/cherry-mx-switches) of your choice [0,60 €]
-- Logic Inverter, e.g. 74HC1G04, to drive the reset pin [0,10 €]
 - Small print button for setup mode
 - LED for status codes
   - short blink: success
   - triple blink: network error
   - blinking quickly five times: program error
-- Resistor and capacitor for multi-functional reset button: https://arduino.stackexchange.com/a/35418 (?!)
+- ~Resistor and capacitor for multi-functional reset button: https://arduino.stackexchange.com/a/35418 (?!)~
+- Logic Inverter, e.g. 74HC1G04, to drive the reset pin [0,10 €]
 
 Cost: ~8€ + Case
 
