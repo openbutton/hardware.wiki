@@ -1,18 +1,17 @@
 # What is it?
-A smart hardware "Do something" button that is connected to your WiFi and powered by an ESP8266 chip programmed with Lua. The target price for one button is $15.
+A smart hardware "Do something" button that is connected to your WiFi and powered by an ESP8266 chip programmed with Lua. The target price for one button should be < $15.
 
 # Hardware
 
 ## Case
 
-3D printed, two variants:
-
-- Standalone: battery-powered, round button (5cm diameter)
-- Integrated: AC-powered, for integration in standard light switches
+3D printed, battery-powered, round button (7cm diameter)
 
 Bottom: holds power supply, ESP8266 and the switch on a PCB
 
 Top: can easily be removed, plugs into the Cherry MX Switch
+
+![](https://static.mo-mar.de/openbutton-overview.png)
 
 ## Electronics
 
